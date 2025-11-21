@@ -53,7 +53,7 @@ Each section of your resume site is scored based on:
 
 I have recorded a **5–10 minute** screen presentation of my project using veed.oi screen recorder.
 
-📎 [View Here the video presentation](https://www.veed.io/edit/fff4a713-c54e-4703-acc0-d8222a246f3f)
+📎 [View Here the video presentation](https://www.veed.io/view/fff4a713-c54e-4703-acc0-d8222a246f3f?source=editor&panel=share)
 
 ## **Challenges faced**
 
